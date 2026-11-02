@@ -222,7 +222,9 @@
   .ih-link{color:#1c1917;font-weight:600;font-size:.88rem;text-decoration:none;border:1px solid #e7e5e4;border-radius:12px;padding:6px 12px}
   .ih-link:hover{background:#fff7ed}
   .ih-in{background:#fff;color:#c2410c;width:32px;height:32px}
+  #hlPop { display: none !important; } /* replaced by ih-annotate.js (Highlight and Note) */
 </style>
+<link rel="stylesheet" href="ih-annotate.css">
 </head>
 <body>
 
@@ -828,5 +830,7 @@
   setSplit(50); renderTimer(); refreshChips(); updateCounts(); setHdr();
 })();
 </script>
+<!-- Highlight and Note (same tool as the Reading Mock Test) -->
+<script src="ih-annotate.js" data-roots="#passageBody, #questionsPanel" data-skip=".explain, .result, .sum-explain"></script>
 </body>
 </html>
